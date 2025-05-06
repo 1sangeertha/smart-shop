@@ -1,0 +1,61 @@
+.container {
+    text-align: center; /* Center the text in the container */
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 20px; /* Space between cards */
+    justify-content: center; /* Center the grid in the container */
+    align-items: center; /* Center items vertically */
+    margin: 20px auto; /* Margin for spacing */
+    max-width: 800px; /* Optional: limit max width */
+}
+
+.card {
+    background: #f9f9f9; /* Card background color */
+    border: 1px solid #ddd; /* Card border */
+    border-radius: 8px; /* Rounded corners */
+    padding: 20px; /* Padding inside the card */
+    text-align: center; /* Center text in card */
+    text-decoration: none; /* Remove underline */
+    transition: background 0.3s; /* Smooth hover effect */
+}
+
+.card:hover {
+    background: #eaeaea; /* Change background on hover */
+}
+
+.card-body {
+    display: flex; /* Flexbox for centering content */
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center items horizontally */
+}
+
+.card-body i {
+    font-size: 48px; /* Increase icon size */
+    margin-bottom: 10px; /* Space below icon */
+}
+.footer {
+    background: #333; /* Background color for the footer */
+    color: white; /* Text color */
+    text-align: center; /* Center the text horizontally */
+    padding: 15px 0; /* Vertical padding for spacing */
+    position: relative; /* Relative positioning */
+    bottom: 0; /* Align to the bottom */
+    width: 100%; /* Full width */
+    margin-top: 20px; /* Space above footer */
+    clear: both; /* Clear any floated elements */
+}
+
+body {
+    display: flex;
+    flex-direction: column; /* Align children in a column */
+    min-height: 100vh; /* Ensure the body takes at least full height of viewport */
+}
+
+.container {
+    flex: 1; /* Allow the container to grow and fill the space */
+    text-align: center; /* Center text in the container */
+    margin-bottom: 20px; /* Space below container */
+}
